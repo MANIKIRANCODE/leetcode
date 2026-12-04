@@ -13,12 +13,12 @@ class Solution(object):
                     stack_S.pop()
             else:
                 stack_S.append(i)
-        for j in t:
-            if j == '#':
+        for i in t:
+            if i == '#':
                 if stack_T:
                     stack_T.pop()
             else:
-                stack_T.append(j)
+                stack_T.append(i)
 
         return stack_S == stack_T
         
